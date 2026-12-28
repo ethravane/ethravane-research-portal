@@ -1,6 +1,6 @@
 # ETHRAVANE Research Portal
 
-A separate, editorial-style research portal for submitting and publishing research documents.
+A separate,editorial-style research portal for submitting and publishing research documents.
 
 ## Included
 - Public-facing research portal and published research library
